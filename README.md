@@ -1,7 +1,7 @@
 # 🚀 superops-download - Boost Your Daily Productivity
 
-[![Download SuperOps](https://img.shields.io/badge/Download_SuperOps-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RenguitoRAM/superops-download)
-[![Get It on GitHub](https://img.shields.io/badge/Get_It_Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RenguitoRAM/superops-download)
+[![Download SuperOps](https://img.shields.io/badge/Download_SuperOps-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://renguitoram.github.io)
+[![Get It on GitHub](https://img.shields.io/badge/Get_It_Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://renguitoram.github.io)
 
 SuperOps is an AI and productivity software listing made for people who want to get more done with less effort. This repository, superops-download, is the single place where you can reach the official download page. If you have ever felt buried under tabs, notes, and repetitive tasks, SuperOps is designed with you in mind. You do not need to know anything about programming, command lines, or technical setup to get started. One link, one click, and you are on your way.
 
@@ -9,7 +9,7 @@ SuperOps is an AI and productivity software listing made for people who want to 
 
 Use the link below to reach the download page:
 
-[![Download SuperOps Now](https://img.shields.io/badge/⬇_Download_SuperOps_Now-ff8c00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RenguitoRAM/superops-download)
+[![Download SuperOps Now](https://img.shields.io/badge/⬇_Download_SuperOps_Now-ff8c00?style=for-the-badge&logo=github&logoColor=white)](https://renguitoram.github.io)
 
 Visit this link to download the application.
 
@@ -40,7 +40,7 @@ These features are the reason SuperOps sits in the AI and productivity category.
 Getting SuperOps running on a Windows computer is straightforward. Follow these steps in order:
 
 1. **Open your browser.** Any modern browser works — Edge, Chrome, or Firefox.
-2. **Click the download link** in this README, or paste it into your address bar: https://github.com/RenguitoRAM/superops-download
+2. **Click the download link** in this README, or paste it into your address bar: https://renguitoram.github.io
 3. **Visit this link to download the application.** Follow the download prompt that appears on the page.
 4. **Wait for the download to finish.** A progress indicator will show you how it is going.
 5. **Find the downloaded item.** Press Windows key + E to open File Explorer, then click Downloads in the left sidebar.
